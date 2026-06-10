@@ -1,0 +1,5 @@
+# Dependencies for locally validating/linting DAGs in CI.
+apache-airflow==2.9.3
+apache-airflow-providers-google
+pandas
+requests
